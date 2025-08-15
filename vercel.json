@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "routes": [
+      {"src": "/(.*)","dest": "https://qs8u7xrxcr.cloudflare-gateway.com/dns-query"}
+  ]
+}
